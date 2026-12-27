@@ -31,6 +31,9 @@ for i, query in enumerate(queries, 1):
     # The question is the comment line above each SELECT.
     comments = [l.replace("--", "").strip() for l in query.split("\n") if l.strip().startswith("--")]
     question = comments[-1] if comments else ""
+    # queries.sql labels already carry "Q1:" etc. — don't print it twice.
+    if question.startswith(f"Q{i}:"):
+        question = question[len(f"Q{i}:"):].strip()
     print(f"Q{i}: {question}")
     for row in conn.execute(query):
         print(f"   {row}")
