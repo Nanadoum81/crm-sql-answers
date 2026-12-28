@@ -1,0 +1,15 @@
+opportunity_id,contact_id,stage,value,source,created_date,closed_date
+1,1,new,2400,Google,2026-12-21,
+2,2,contacted,8900,Facebook,2026-12-21,
+3,3,booked,3200,Google,2026-12-22,
+4,4,new,5600,Referral,2026-12-22,
+5,5,contacted,1150,Instagram,2026-12-23,
+6,6,won,1850,Google,2026-12-23,2026-12-26
+7,6,booked,1200,Google,2026-12-27,
+8,7,new,2750,Facebook,2026-12-24,
+9,8,contacted,6400,Google,2026-12-24,
+10,9,booked,2980,Instagram,2026-12-25,
+11,10,lost,4300,Referral,2026-12-25,2026-12-28
+12,11,new,1600,Google,2026-12-26,
+13,12,won,7500,Facebook,2026-12-26,2026-12-30
+14,12,contacted,3300,Facebook,2026-12-29,

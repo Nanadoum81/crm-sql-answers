@@ -1,13 +1,13 @@
-name,source,stage,created
-Alpha Plumbing,Google,new,2026-12-21
-Beta Roofing,Facebook,contacted,2026-12-21
-Gamma Dental,Google,booked,2026-12-22
-Delta HVAC,Referral,new,2026-12-22
-Epsilon Salon,Instagram,contacted,2026-12-23
-Zeta Towing,Google,won,2026-12-23
-Eta Fitness,Facebook,new,2026-12-24
-Theta Legal,Google,contacted,2026-12-24
-Iota Medspa,Instagram,booked,2026-12-25
-Kappa Auto,Referral,lost,2026-12-25
-Lambda Cafe,Google,new,2026-12-26
-Mu Landscaping,Facebook,won,2026-12-26
+contact_id,name,source,created_date
+1,Alpha Plumbing,Google,2026-12-21
+2,Beta Roofing,Facebook,2026-12-21
+3,Gamma Dental,Google,2026-12-22
+4,Delta HVAC,Referral,2026-12-22
+5,Epsilon Salon,Instagram,2026-12-23
+6,Zeta Towing,Google,2026-12-23
+7,Eta Fitness,Facebook,2026-12-24
+8,Theta Legal,Google,2026-12-24
+9,Iota Medspa,Instagram,2026-12-25
+10,Kappa Auto,Referral,2026-12-25
+11,Lambda Cafe,Google,2026-12-26
+12,Mu Landscaping,Facebook,2026-12-26
